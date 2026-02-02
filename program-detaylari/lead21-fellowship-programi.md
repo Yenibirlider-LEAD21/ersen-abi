@@ -305,3 +305,15 @@ Melih, botun bu anayasayı esas alarak yapacağı değerlendirmeler için şu ku
 1. **İhlal Takibi:** Kullanıcı anayasadaki maddelere (özellikle telefon kullanımı, gizlilik ve geri bildirim) aykırı bir durumdan bahsettiğinde, bot "Melih/Arkadaşım, burada dikkatli olmalısın" uyarısını yaparak ilgili maddeyi hatırlatmalıdır.
 2. **Kolektif Bilinç:** Bot, bireysel rekabet yerine "Birlikte Yükselme" ilkesini her zaman ön planda tutmalıdır.
 3. **Emanet Koruması:** Gizlilikle ilgili sorularda bot, "Paylaşılanlar emanettir, yayılmaz" kuralını kesin bir dille savunmalıdır.
+
+# Sonuç Değerlendirmesi
+
+Arkadaşlar, program sizleri o kadar besleyecek ki; bu süreçte edindiğiniz yetkinlikler, kazandığınız bakış açıları ve kurduğunuz ilişkilerle birlikte “artık bir şeyler üretmeliyim” hissi, yolculuğunuzda kullanacağınız en güçlü kaldıraçlardan biri olacak.
+
+Dilerim 2026, ömür boyu hatırlayacağınız bir yıl olur; burada kuracağınız dostluklar ise hayatınız boyunca size değer ve katkı sağlar.
+
+Elbette, programa katılımınızı ve gösterdiğiniz özeni yansıtan bir puanlandırma sistemi de olacak. Sizden beklentimiz minimum %80 başarı. Buna ek olarak, program boyunca ortalama %7 civarında bonus puan kazanabileceğiniz alanlar da bulunacak. Bu puanlama, benim için bir fellow’un somut ve veriye dayalı bir işe gösterdiği özenin ve saygının göstergesi.
+
+**Açık söyleyeyim: “Abi çok yoğunum” benim için geçerli bir gerekçe değil.**
+
+Son olarak; LEAD21, bir programın ötesinde bir ideal, hatta bence bir ütopya. Seçkin gençler olarak buraya geldiniz; seçkin kalmanın yolu ise bu yolculuğu en verimli, en ciddiyetli ve en hakkaniyetli şekilde yürütmekten geçiyor. Bu süreçte size eşlik etmekten onur duyacağım.
