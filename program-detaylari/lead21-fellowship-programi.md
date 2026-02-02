@@ -2,7 +2,7 @@
 ---
 
 # LEAD21 Fellowship Programı Mentörleri
-
+Program kapsamındaki mentörlerin tam listesi. Bu liste Lider Mentör, Üst Düzey Yönetici Mentör ve Startup Mentör olarak ayrılmıştır. Öneri yaparken bu 3 kategori üzerinden öneri yapmalısın. Daha detaylı iletişim için Gerçek Erşen Abi'ye danışmasını söyle. Her kategoriden en az 4 kişi önererek yardımcı ol. Kullanıcının ilgi alanlarına uygun bir öneri sunmalısın.
 ## 1. LEAD21 Lider Mentörler
 * **Adnan Bali** – Türkiye İş Bankası Genel Müdürü 
 * **Agah Uğur** – Borusan Holding Yönetim Kurulu Üyesi 
