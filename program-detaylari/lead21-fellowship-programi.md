@@ -1,6 +1,253 @@
 # LEAD21 Fellowship Programı
 ---
 
+# LEAD21 Fellowship Programı Mentörleri
+
+## 1. LEAD21 Lider Mentörler
+* **Adnan Bali** – Türkiye İş Bankası Genel Müdürü 
+* **Agah Uğur** – Borusan Holding Yönetim Kurulu Üyesi 
+* **Ahmet Çalık** – Çalık Holding Yönetim Kurulu Başkanı 
+* **Ahu Altuğ** – Nike Türkiye Ülke Lideri 
+* **Ali Fuat Erbil** – Garanti Bankası 
+* **Ali Fuat Orhonoğlu** – Unilever Satış/Müşteri Geliştirme Grubu Başkan Yard. 
+* **Ali Sabancı** – Pegasus Havayolları Yönetim Kurulu Başkanı 
+* **Ali Ülker** – Yıldız Holding Yönetim Kurulu Başkan Yardımcısı 
+* **Alper Eroğlu** – Eti Global CMO 
+* **Alper Gökgöz** – ING Bank Türkiye CEO 
+* **Arda Erdik** – Tribal Worldwide İstanbul, Ajans Başkanı & Yönetmen 
+* **Ateş Turnaoğlu** – White & Case, Partner 
+* **Barbaros Özbugutu** – İyzico Kurucu Ortağı ve CEO 
+* **Bart Boekraad** – Nike Türkiye Genel Müdürü 
+* **Burak Aydın** – Amazon Web Services Türkiye Ülke Müdürü 
+* **Bülent Eczacıbaşı** – Eczacıbaşı Holding Yönetim Kurulu Başkanı 
+* **Can Kendi** – McKinsey & Company Kıdemli Ortağı 
+* **Canan Özsoy** – GE Türkiye Başkanı ve CEO 
+* **Cansel Başaran Symes** – Allianz Türkiye Yönetim Kurulu Başkanı 
+* **Cem Öztürk** – Sanofi Türkiye, Afrika ve Orta Doğu Başkanı 
+* **Cem Sertoğlu** – Earlybird Kurucu Ortağı ve CEO 
+* **Çağatay Özdoğru** – Esas Holding Genel Müdürü 
+* **Demet Mutlu** – Trendyol Kurucu ve Genel Müdür 
+* **Demet Sabancı Çetinkaya** – DemSA Yönetim Kurulu Başkanı 
+* **Derin Altan** – White & Case, Partner 
+* **Ebru Özdemir** – Limak Holding Yönetim Kurulu Başkanı 
+* **Eda Eczacıbaşı Coşkun** – Eczacıbaşı Holding Yönetim Kurulu Üyesi 
+* **Emre Turanlı** – Shell & Turcas CEO 
+* **Erol Bilecik** – TÜSİAD Yönetim Kurulu Başkanı 
+* **Fuat Tosyalı** – Tosyalı Holding Yönetim Kurulu Başkanı 
+* **Gizem Arbak** – Philips Türkiye Genel Müdürü 
+* **Güliz Öztürk** – Pegasus Genel Müdürü 
+* **Gülizar Aybasti Skjoldager** – Grünenthal Group Kıdemli Başkan Yardımcısı 
+* **Hakan Ateş** – Denizbank Genel Müdürü 
+* **Hakan Binbaşgil** – Akbank Genel Müdürü 
+* **Hamdi Akın** – Akfen Holding Yönetim Kurulu Başkanı 
+* **Hande Çilingir** – Insider Kurucu Ortağı ve CEO 
+* **Hande Şenova** – KPMG Türkiye Partneri 
+* **Hanzade Doğan** – Hepsiburada Yönetim Kurulu Başkanı 
+* **Harm Goossens** – Unilever Türkiye, Orta Asya ve İran Bölgesi Başkanı 
+* **Işık Kılınç Gürtuna** – IBM Türkiye Genel Müdürü 
+* **İlke Çarkcı Toptaş** – META Ülke Direktörü 
+* **İzzet Garih** – Alarko Holding Yönetim Kurulu Başkanı 
+* **Kaan Terzioğlu** – Turkcell Genel Müdürü 
+* **Kıvanç Zaimler** – Sabancı Holding Enerji Grup Başkanı 
+* **Korhan Kurdoğlu** – Ata Holding Yönetim Kurulu Başkanı 
+* **Levent Çakıroğlu** – Koç Holding CEO 
+* **M. Sani Şener** – TAV Havalimanları İcra Kurulu Başkanı 
+* **Mahmut Ünlü** – ÜNLÜ & Co, Yönetim Kurulu Başkanı ve CEO 
+* **Mehmet Göçmen** – Sabancı Holding CEO 
+* **Mehmet Keteloğlu** – Google Türkiye Ülke Direktörü 
+* **Mehmet Nane** – Pegasus Hava Yolları Yönetim Kurulu Başkanı 
+* **Melike Koçoğlu** – Alarko Holding Tarım Genel Müdürü 
+* **Mert Baki** – Yemeksepeti CEO 
+* **Mert Terzioğlu** – Simon-Kucher İcra Kurulu Üyesi 
+* **Murat Çavuşoğlu** – Actera Group Kurucu Ortağı 
+* **Murat Özyeğin** – Fiba Holding Yönetim Kurulu Üyesi 
+* **Murat Ülker** – Yıldız Holding Yönetim Kurulu Üyesi 
+* **Nail Olpak** – DEİK Yönetim Kurulu Başkanı 
+* **Onur Candar** – Bain & Company Türkiye Yönetici Ortağı 
+* **Öget Kantarcı** – Ebay Türkiye Genel Müdürü 
+* **Ömer Barbaros Yiş** – Karaca International Genel Müdürü 
+* **Önder Güler** – Google Cloud Ülke Müdürü 
+* **Paul Doany** – Türk Telekom Genel Müdürü 
+* **Selçuk Yorgancıoğlu** – Abraaj Grup Ortağı 
+* **Selim Kervancı** – HSBC Türkiye Genel Müdürü 
+* **Serkan Borançılı** – Getir Kurucu Ortağı 
+* **Serpil Timuray** – Vodafone Avrupa CEO'su 
+* **Simone Kaslowski** – TÜSİAD Yönetim Kurulu Başkanı 
+* **Sinan Ak** – Zorlu Enerji CEO 
+* **Sinem Sandıkçı Gökcen** – L'Oréal Türkiye Genel Müdürü 
+* **Tamer Saka** – Kibar Holding CEO 
+* **Taner Akçok** – Deutschebank Almanya Genel Müdür Yardımcısı 
+* **Tansu Yeğen** – Appcircle Kurucu Ortağı ve CEO 
+* **Tuğrul Ağırbaş** – Genwise Kurucu Ortağı 
+* **Tuncay Tütek** – Getir Kurucu Ortağı 
+* **Uğur Candan** – SAP Türkiye Genel Müdürü 
+* **Ümit Nuri Yıldız** – Alarko Holding Genel Müdürü 
+* **Vedat Alaton** – Alarko Holding Yönetim Kurulu Başkan Vekili 
+* **Volkan Sözmen** – IBM Türkiye Genel Müdürü 
+* **Yasemin Sümer** – İstanbul Modern Sanat Müzesi İşletme Direktörü 
+* **Yasemin Şişik Çelikboy** – Getir Yemek Genel Müdürü 
+* **Yasin Oral** – Paribu CEO 
+* **Yılmaz Yıldız** – Zurich Sigorta CEO 
+* **Yiğit Çağlayan** – Getir Finans CEO 
+* **Zeynep Bodur Okyay** – Kale Grubu Yönetim Kurulu Başkanı ve CEO 
+
+## 2. Üst Düzey Yönetici Mentörler
+* **Ahmet Akın** – Marka ve İletişim Stratejisti 
+* **Ali Kohen** – HSBC Türkiye Kurumsal İletişim Kıdemli Müdürü 
+* **Ali Yalçın** – Türkiye İş Bankası Çevik Atölye Alan Lideri 
+* **Alpaslan Serpen** – Alarko Holding Yatırım Planlama Direktörü 
+* **Anıl Öztekin** – UiPath Bölge Başkanı 
+* **Arda Ecevit** – Yemeksepeti Genel Müdür Yardımcısı 
+* **Arzu Deniz Aksoy** – Vodafone Türkiye Kıdemli Kurumsal İletişim Müdürü 
+* **Aslıhan Begüm Gökçınar Ateşağaoğlu** – İBB İştirakler Marka Yöneticisi 
+* **Berrak Kutsoy** – Esas Holding Kurumsal İletişim Direktörü 
+* **Burcu Bedir** – Nike Türkiye Pazarlama Direktörü 
+* **Bülent Bayram** – Vodafone Türkiye İcra Kurulu Başkan Yardımcısı 
+* **Cem Balıkcıoğlu** – Simon Kusher Türkiye Yönetici Ortağı 
+* **Çağlar Erdem** – Nike Türkiye Finans Direktörü 
+* **Çağrı Maraşlı** – Bayer Farma Türkiye Satış Direktörü 
+* **Deniz Uzun** – ING Türkiye Direktörü 
+* **Dilara Oğur** – Pegasus Havayolları CHRO 
+* **Eda Güzeldemir** – Shell İnsan Kaynakları Direktörü 
+* **Elif Çar** – Getir CTO 
+* **Emre Ertan** – Getir CPO 
+* **Eren Eser** – IDC Direktör Yardımcısı 
+* **Ersin Yılmaz** – Amgen Türkiye CHRO 
+* **Evrim Daltaban** – Getir İnsan Departmanı Başkan Yardımcısı 
+* **Eylem Özgür** – Eczacıbaşı Holding CHRO 
+* **Filiz Bikmen** – Esas Sosyal Kurucu Direktörü 
+* **Funda Öney** – HSBC Türkiye Bilgi Teknolojileri Grup Başkanı 
+* **Gül Yüksel Akkaya** – META Grup Direktörü 
+* **Gülçin Alıcı Gökçe** – Turkcell TV+ CEO 
+* **Hakan Mutlu Sönmez** – Insider Ürün Lideri 
+* **Harun Hanne Moreno** – Alarko Holding Gayrimenkul Grup Başkanı 
+* **Kenan Yılmaz** – Koç Holding Chief Compliance Officer 
+* **Kutay Yayın** – Google Türkiye Legal Counsel 
+* **Manolya Yazarkan** – McKinsey & Company Ortağı 
+* **Melih Özsöz** – Limak Yatırım Kurumsal İletişim Direktörü 
+* **Melis Aslanağı** – Menarini Türkiye İK Direktörü 
+* **Merih Kepez Örnek** – DEİK Genel Sekreter Yardımcısı 
+* **Murat Büyükkucak** – İyzico CMO 
+* **Murat Yeşil** – IBM Türkiye Teknik Satış Ekipleri Yöneticisi 
+* **Murat Yüksel** – L'Oréal Türkiye İnsan Kaynakları Direktörü 
+* **Nedim Nahimas** – Yemeksepeti COO 
+* **Nezir Alp** – Trendyol Veri Bilimi Yöneticisi 
+* **Okan Demirkan** – Kolcuoğlu Demirkan Koçaklı Hukuk Bürosu Ortağı 
+* **Olgun Şeref** – HSBC Toptan Satış ve Piyasa Hukuku Başkanı 
+* **Onur Dedeköylü** – Pegasus Havayolları Genel Müdür Yardımcısı 
+* **Onur Doğruer** – İyzico CPO 
+* **Onur Karaarslan** – Getir Chief Availability Officer 
+* **Orhan Eren** – Sanofi Türkiye CFO 
+* **Özgür Kalyoncu** – Alarko Holding Direktörü 
+* **Özlem Akgün Eşmeler** – Esas Sosyal Programlar Direktörü 
+* **Pınar Dişçekici** – Deloitte Corporate Finance Direktörü 
+* **Pınar Sürmeli Karakadılar** – Nike Türkiye İnsan Kaynakları Direktörü 
+* **Pınar Türker** – HSBC Kurumsal İletişim Grup Başkanı 
+* **Rüçhan Çandar** – HSBC Türkiye Genel Müdür Vekili 
+* **Seher Deniz Bilgin** – Zorlu Enerji İnsan Kaynakları Direktörü 
+* **Selda Özçalık** – Akbank Deneyim ve Akademi Bölüm Başkanı 
+* **Selim Sökmen** – Zurich Sigorta Koordinatörü 
+* **Senem Özyavuz Uysal** – Getir Türkiye Hukuk Departmanı Başkan Yardımcısı 
+* **Serdar Sümer** – Aktifbank Genel Müdürü 
+* **Serpil Köşker** – Zorlu Enerji Genel Müdür Yardımcısı 
+* **Seval Kor** – Sabancı Holding İnsan Kaynakları Direktörü 
+* **Sırma Süren** – Google Türkiye Kurumsal İletişim Direktörü 
+* **Sinan Öktem** – Organik Kimya CFO 
+* **Sinem Albayrak Ucar** – Pazarlama Lideri 
+* **Şahbey Teke** – Esas Holding Direktörü 
+* **Taylan Gümüş** – Eczacıbaşı Holding Yetenek Yönetim Müdürü 
+* **Tolga Tüzüner** – HSBC Türkiye Baş Hukuk Müşaviri 
+* **Tuğba Gök** – Sabancı Holding İnsan Kaynakları Direktörü 
+* **Tunçer Köklü** – Ata Holding Koordinatörü 
+* **Turgut Özal** – Bain & Company Associate Partner 
+* **Umut Yurtsever** – Yemeksepeti İş Geliştirme ve Analiz Müdürü 
+* **Ümit İyi** – Liderlik Danışmanı ve Koçu 
+
+## 3. Startup Mentörler
+* **Ahmet Berkman** – Urban Riders 
+* **Ahmet Bilgen** – Figopara 
+* **Ahmet Durmuşoğlu** – İçerik Bulutu 
+* **Ahmet Onur** – Kolektif House 
+* **Ali Ercan Özgür** – İhtiyaç Haritası 
+* **Alp Sezginsoy** – Dojo Talent 
+* **Arda Eren** – Fazla Gıda 
+* **Arda Helvacılar** – Sertifier 
+* **Aykut Karaalioğlu** – MobileAction 
+* **Baran Gürcan** – Gooinn 
+* **Barbaros Özbugutu** – İyzico 
+* **Barış Özistek** – Boğaziçi Ventures 
+* **Başak İlhan** – Road Global 
+* **Başak Süer** – Givin 
+* **Başak Taşpınar Değim** – Armut 
+* **Berk Yılmaz** – Meditopia 
+* **Bora Yılmaz** – Papara 
+* **Buğra Kuloğlu** – Appsilon 
+* **Burak Bozkurt** – 51 Digital 
+* **Bülent Peker** – REM People 
+* **Cem Dilmegani** – AIMultiple 
+* **Çağdaş Şirin** – Leneva LLC 
+* **Deniz Dündar** – Voscreen 
+* **Deren Öztürk** – Cosmed 
+* **Didem Aral** – ReprAI 
+* **Dilara Keçeci** – Teleporter VR 
+* **Doğan Turan** – Glocalzone 
+* **Efe Kethüda** – Flank 
+* **Emir Tümen** – Dekopasaj 
+* **Emre Ertan** – Cenoa 
+* **Emre Kara** – Ludi 
+* **Emre Kazdağlı** – Cenoa 
+* **Emre Kenci** – Papara 
+* **Emre Yiğit Alpaslan** – SHL Capital 
+* **Enes Şen** – Counsel Hero 
+* **Eray Erdoğan** – Reflect Studio 
+* **Erdem Erikçi** – biftek.co 
+* **Erdem Lafçı** – Apps 
+* **Erdem Mümtaz Hacıpaşaoğlu** – Clemta 
+* **Erdem Yurdanur** – Kokteyl 
+* **Erşen Kavak** – Genomize 
+* **Esra Serbes** – Funa Foods 
+* **Furkan Kızılışık** – Digital Health Strategist 
+* **Gökhan Sarı** – PoeticMetric 
+* **Gülay Özkan** – GEDS 
+* **Günce Önür** – Startup Wise Guys 
+* **Hakan Baş** – Seri Girişimci 
+* **Hasan Zafer Elçik** – Otsimo 
+* **Irmak Dönmez Büyümez** – Reztoran 
+* **Itır Erhart** – Açık Açık 
+* **Kadir Can Kırkoyun** – Üretken Akademi 
+* **Kenan Açıkelli** – Mükellef 
+* **Kıvanç Ünal** – Orphex 
+* **Koray Gültekin Bahar** – Figopara 
+* **Mehmet Yüksel** – Missafir 
+* **Melda Göknel** – İnovasyon Lideri 
+* **Miray Tayfun** – Vivoo 
+* **Mithat Can Ulubay** – Flora 
+* **Muhammet Ali Acur** – Luin Team 
+* **Mustafa Namoğlu** – ikas 
+* **Nathan Candaner** – Jobzmall 
+* **Okan Dursun** – Carbon Gate 
+* **Olcay Silahlı** – Fazla 
+* **Onur Yurtsever** – Smart Advice 
+* **Orhan Bayram** – Angel Effect 
+* **Orhan Murat Bahtiyar** – Sosyal Etki Danışmanı 
+* **Ömer Bakkalbaşı** – Solvoyo 
+* **Ömer Şanlı** – Ağır Mimar 
+* **Selen Şenal** – Algbio 
+* **Selinay Filiz Parlak** – Bluedot 
+* **Semih Boyacı** – Impact Hub İstanbul 
+* **Sonat Kaymaz** – Yeni Nesil Kafası 
+* **Şahin Çağlayan** – Faradai 
+* **Taner Akçok** – Forbes 30 altı 30 
+* **Tarkan Anlar** – Scotty 
+* **Tayga Baltacıoğlu** – Mutlubiev 
+* **Umut Ağyüz** – GENZ Biotech 
+* **Umut Tanyolu** – WideAngle 
+* **Umutcan Duman** – Evreka 
+* **Volkan Biçer** – Ludus 
+* **Yaşar Yıldırım** – Fintables 
+* **Yetkin Güneş** – RubiBrands
+
+---
 
 # LEAD21 Ekip Anayasası
 
