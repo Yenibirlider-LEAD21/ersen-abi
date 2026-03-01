@@ -1,12 +1,12 @@
-# SEKTÖREL DERİNLEŞME
+# SEktüREL DERİNLEŞME
 
 ### Neyi Amaçlar?
-Bu modülün amacı; kariyer hedefinizdeki sektörler ile ilgili olarak kulaktan dolma bilgiler ve ünvan romantizmiyle değil, gerçek temaslar ve somut kanıtlar üzerinden bilinçli bir kariyer tercihi yaptırmaktır.
+Bu modülün amacı; kariyer hedefinizdeki sektörler ile ilgili olarak kulaktan dolma bilgiler ve ünvan romantizmiyle değil, gerçek temaslar ve somut kanıtlar üzerinden bilinüli bir kariyer tercihi yaptırmaktır.
 
 ### Neyi Hedefler?
-* CV’nizde diğer adaylardan sizi öne çıkaracak ve dikkat çekmenizi sağlayacak bir **“Sector Deep Dive Report – X Industry”** bilgisi
-* “Ben bu sektörü gerçekten tanıyorum” dedirtecek kadar ciddi bir derinlik çalışması
-* Mülakatlarda: “Bu sektörü neden istiyorsun?” sorusuna net cevap üretmek.
+* Cvnizde diğer adaylardan sizi öne çıkaracak ve dikkat çekmenizi sağlayacak bir **Sector Deep Dive Report  X Industry** bilgisi
+* Ben bu sektörü gerçekten tanıyorum dedirtecek kadar ciddi bir derinlik çalışması
+* Mülakatlarda: Bu sektörü neden istiyorsun? sorusuna net cevap üretmek.
 
 **Modül tarihi:** Eylül - Ekim  
 **Modül süresi:** 5 hafta  
